@@ -35,6 +35,8 @@ date,ticker,direction,alpha_name
 2020-02-28,HYG,1,alpha_mean_reversion
 2020-02-28,QQQ,1,alpha_mean_reversion
 2020-03-02,QQQ,1,alpha_mean_reversion
+2020-06-08,XLE,-1,alpha_mean_reversion
+2020-11-18,XLE,-1,alpha_mean_reversion
 2020-12-16,USO,-1,alpha_mean_reversion
 2020-12-17,USO,-1,alpha_mean_reversion
 2020-12-18,USO,-1,alpha_mean_reversion
@@ -46,6 +48,7 @@ date,ticker,direction,alpha_name
 2021-01-15,USO,-1,alpha_mean_reversion
 2021-06-21,XLF,1,alpha_mean_reversion
 2021-07-20,IWM,1,alpha_mean_reversion
+2021-07-20,XLE,1,alpha_mean_reversion
 2021-10-05,QQQ,1,alpha_mean_reversion
 2022-01-21,VNQ,1,alpha_mean_reversion
 2022-01-24,SPY,1,alpha_mean_reversion
@@ -54,6 +57,7 @@ date,ticker,direction,alpha_name
 2022-01-25,VNQ,1,alpha_mean_reversion
 2022-01-26,VNQ,1,alpha_mean_reversion
 2022-01-27,VNQ,1,alpha_mean_reversion
+2022-06-21,XLE,1,alpha_mean_reversion
 2022-08-01,VNQ,-1,alpha_mean_reversion
 2022-08-09,IWM,-1,alpha_mean_reversion
 2022-12-05,TLT,-1,alpha_mean_reversion
